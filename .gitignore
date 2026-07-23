@@ -1,0 +1,19 @@
+# Local instructions and agent state
+AGENTS.md
+.agents/
+
+# Build outputs
+AutoLayout.exe
+AutoLayout.Tests.exe
+AutoLayout-v*.exe
+*.pdb
+
+# Runtime and local data
+AutoLayout.log
+AutoLayout.user-dictionary.txt
+
+# Historical and generated data
+archive/
+.dictionary-cache/
+.release-staging/
+SwitchKeys-*.zip
